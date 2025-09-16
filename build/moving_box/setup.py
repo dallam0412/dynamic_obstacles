@@ -1,1 +1,0 @@
-/home/dhanush/turtlebot3_ws/src/moving_box/setup.py
