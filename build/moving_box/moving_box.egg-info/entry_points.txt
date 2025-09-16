@@ -1,0 +1,3 @@
+[console_scripts]
+oscillator = moving_box.oscillator:main
+

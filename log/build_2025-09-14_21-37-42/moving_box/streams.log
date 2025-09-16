@@ -1,0 +1,38 @@
+[0.645s] Invoking command in '/home/dhanush/turtlebot3_ws/src/moving_box': PYTHONPATH=/home/dhanush/turtlebot3_ws/build/moving_box/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/moving_box build --build-base /home/dhanush/turtlebot3_ws/build/moving_box/build install --record /home/dhanush/turtlebot3_ws/build/moving_box/install.log --single-version-externally-managed install_data
+[0.861s] running egg_info
+[0.861s] creating ../../build/moving_box/moving_box.egg-info
+[0.861s] writing ../../build/moving_box/moving_box.egg-info/PKG-INFO
+[0.861s] writing dependency_links to ../../build/moving_box/moving_box.egg-info/dependency_links.txt
+[0.861s] writing entry points to ../../build/moving_box/moving_box.egg-info/entry_points.txt
+[0.862s] writing requirements to ../../build/moving_box/moving_box.egg-info/requires.txt
+[0.862s] writing top-level names to ../../build/moving_box/moving_box.egg-info/top_level.txt
+[0.862s] writing manifest file '../../build/moving_box/moving_box.egg-info/SOURCES.txt'
+[0.863s] reading manifest file '../../build/moving_box/moving_box.egg-info/SOURCES.txt'
+[0.863s] adding license file 'LICENSE'
+[0.863s] writing manifest file '../../build/moving_box/moving_box.egg-info/SOURCES.txt'
+[0.863s] running build
+[0.863s] running build_py
+[0.864s] creating /home/dhanush/turtlebot3_ws/build/moving_box/build
+[0.864s] creating /home/dhanush/turtlebot3_ws/build/moving_box/build/lib
+[0.864s] creating /home/dhanush/turtlebot3_ws/build/moving_box/build/lib/moving_box
+[0.864s] copying moving_box/__init__.py -> /home/dhanush/turtlebot3_ws/build/moving_box/build/lib/moving_box
+[0.864s] copying moving_box/oscillator.py -> /home/dhanush/turtlebot3_ws/build/moving_box/build/lib/moving_box
+[0.864s] running install
+[0.864s] running install_lib
+[0.865s] creating /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box
+[0.865s] copying /home/dhanush/turtlebot3_ws/build/moving_box/build/lib/moving_box/__init__.py -> /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box
+[0.865s] copying /home/dhanush/turtlebot3_ws/build/moving_box/build/lib/moving_box/oscillator.py -> /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box
+[0.865s] byte-compiling /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box/__init__.py to __init__.cpython-310.pyc
+[0.865s] byte-compiling /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box/oscillator.py to oscillator.cpython-310.pyc
+[0.866s] running install_data
+[0.866s] creating /home/dhanush/turtlebot3_ws/install/moving_box/share/ament_index
+[0.866s] creating /home/dhanush/turtlebot3_ws/install/moving_box/share/ament_index/resource_index
+[0.866s] creating /home/dhanush/turtlebot3_ws/install/moving_box/share/ament_index/resource_index/packages
+[0.866s] copying resource/moving_box -> /home/dhanush/turtlebot3_ws/install/moving_box/share/ament_index/resource_index/packages
+[0.866s] copying package.xml -> /home/dhanush/turtlebot3_ws/install/moving_box/share/moving_box
+[0.866s] running install_egg_info
+[0.867s] Copying ../../build/moving_box/moving_box.egg-info to /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving_box-0.0.0-py3.10.egg-info
+[0.868s] running install_scripts
+[0.882s] Installing oscillator script to /home/dhanush/turtlebot3_ws/install/moving_box/lib/moving_box
+[0.883s] writing list of installed files to '/home/dhanush/turtlebot3_ws/build/moving_box/install.log'
+[0.902s] Invoked command in '/home/dhanush/turtlebot3_ws/src/moving_box' returned '0': PYTHONPATH=/home/dhanush/turtlebot3_ws/build/moving_box/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/moving_box build --build-base /home/dhanush/turtlebot3_ws/build/moving_box/build install --record /home/dhanush/turtlebot3_ws/build/moving_box/install.log --single-version-externally-managed install_data

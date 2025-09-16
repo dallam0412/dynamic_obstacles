@@ -1,0 +1,19 @@
+[1.528s] Invoking command in '/home/dhanush/turtlebot3_ws/build/moving_box': PYTHONPATH=/home/dhanush/turtlebot3_ws/build/moving_box/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dhanush/turtlebot3_ws/build/moving_box/build --no-deps symlink_data --force
+[1.810s] running develop
+[2.000s] running egg_info
+[2.000s] writing moving_box.egg-info/PKG-INFO
+[2.000s] writing dependency_links to moving_box.egg-info/dependency_links.txt
+[2.001s] writing entry points to moving_box.egg-info/entry_points.txt
+[2.001s] writing requirements to moving_box.egg-info/requires.txt
+[2.001s] writing top-level names to moving_box.egg-info/top_level.txt
+[2.003s] reading manifest file 'moving_box.egg-info/SOURCES.txt'
+[2.003s] writing manifest file 'moving_box.egg-info/SOURCES.txt'
+[2.047s] running build_ext
+[2.047s] Creating /home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages/moving-box.egg-link (link to .)
+[2.048s] Installing oscillator script to /home/dhanush/turtlebot3_ws/install/moving_box/lib/moving_box
+[2.048s] 
+[2.048s] Installed /home/dhanush/turtlebot3_ws/build/moving_box
+[2.048s] running symlink_data
+[2.049s] symbolically linking /home/dhanush/turtlebot3_ws/build/moving_box/resource/moving_box -> /home/dhanush/turtlebot3_ws/install/moving_box/share/ament_index/resource_index/packages
+[2.049s] symbolically linking /home/dhanush/turtlebot3_ws/build/moving_box/package.xml -> /home/dhanush/turtlebot3_ws/install/moving_box/share/moving_box
+[2.117s] Invoked command in '/home/dhanush/turtlebot3_ws/build/moving_box' returned '0': PYTHONPATH=/home/dhanush/turtlebot3_ws/build/moving_box/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush/turtlebot3_ws/install/moving_box/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/dhanush/turtlebot3_ws/build/moving_box/build --no-deps symlink_data --force
